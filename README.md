@@ -23,7 +23,7 @@ Nia's game environment looks nice, but the character’s movement is a little sl
 
 #### Report 2
 
-Harini’s game works well overall, and the main mechanics function as expected. However, a brown line sometimes appears on the screen when the character jumps several times. Although this visual glitch does not affect the gameplay, it can be a little distracting. I would suggest checking the jumping animation or sprite rendering to fix this issue. Overall, the game runs well and is enjoyable to play.
+Harini's game works well overall, and the main mechanics function as expected. However, a brown line sometimes appears on the screen when the character jumps several times. Although this visual glitch does not affect the gameplay, it can be a little distracting. I would suggest checking the jumping animation or sprite rendering to fix this issue. Overall, the game runs well and is enjoyable to play.
 
 ### Milestone 2
 #### Report 1
