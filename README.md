@@ -12,7 +12,13 @@ I also had some trouble making the checklist. The checklist did not appear at fi
 
 
 ### Milestone 2
-TODO.
+1. Technical Problem and Solution
+
+One technical problem I encountered was that some kickable items changed their positions or floated above the shelves when I started the game. They looked correct in the Scene view, but their positions changed in Play mode. Some items also had problems colliding with the ground after being kicked.
+
+I realized that the collision boxes did not match the actual size of some sprites, especially after I duplicated existing items and changed their sprites. To solve this problem, I adjusted the Size and Offset of the Box Collider 2D components and repositioned the items on the shelves. I also tested the collision behavior of the Kickable class and its OnCollisionEnter2D() method by kicking the items and checking whether they disappeared with an explosion effect and sound. After several tests and adjustments, the items stayed in their correct positions and worked properly when kicked. This helped me understand how Rigidbody2D, colliders, and sprites work together in Unity.
+
+
 
 ## Playtesting Reports
 ### Milestone 1
