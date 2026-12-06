@@ -32,8 +32,10 @@ Nia's game environment looks nice, but the character’s movement is a little sl
 Harini's game works well overall, and the main mechanics function as expected. However, a brown line sometimes appears on the screen when the character jumps several times. Although this visual glitch does not affect the gameplay, it can be a little distracting. I would suggest checking the jumping animation or sprite rendering to fix this issue. Overall, the game runs well and is enjoyable to play.
 
 ### Milestone 2
+
 #### Report 1
-TODO.
+
+Alexia's game is nice! However, I noticed that some kickable objects were pushed away when I jumped near them, even without kicking them. This sometimes made it difficult to kick the objects and test the explosion effects. However, when I successfully kicked an object, the explosion effect worked properly. Other than this issue, everything else worked well, and I did not notice any other bugs.
 
 #### Report 2
 TODO.
