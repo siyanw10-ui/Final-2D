@@ -38,7 +38,8 @@ Harini's game works well overall, and the main mechanics function as expected. H
 Alexia's game is nice! But I noticed that some kickable objects were pushed away when I jumped near them, even without kicking them. This sometimes made it difficult to kick the objects and test the explosion effects. However, when I successfully kicked an object, the explosion effect worked properly. Other than this issue, everything else worked well, and I did not notice any other bugs.
 
 #### Report 2
-TODO.
+Nia's game has a nice layout, and the controls are easy to understand. One thing that could be improved is the checklist. It is sometimes difficult to tell which items still need to be kicked. I would suggest making the completed items more noticeable by changing their colors. The game over screen is very clear! And the restart button makes it easier to play again. 
+
 
 ## Open-Source Assets
 - [Interior sprites](https://rcpstd.itch.io/interior-tileset-asset-pack-16x16)
